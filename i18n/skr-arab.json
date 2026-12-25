@@ -1,0 +1,26 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wlm-extension-desc": "Wiki Loves Monuments فوٹوگرافی مقابلے نال جُڑی معلومات تے پیغام شامل کریندے",
+	"wlm-no-contest-year": "$1 اِچ کوئی Wiki Loves Monument مقابلہ کائنی ہا۔",
+	"wlm-no-url-bad-country": "اسان مقامی مقابلے دی ویب سائٹ حاصل کائنی کر سڳے۔ $1 درست ملک کوڈ کائنی۔",
+	"wlm-country-not-given": "تساں کوں ملک کوڈ ݙیوݨا پوسی۔",
+	"wlm-country-not-participating-year": "«$1» Wiki Loves Monuments $2 اِچ حصہ کائنی گھندا",
+	"wlm-sidebar-portlet": "ٻئے ملک",
+	"wlm-international-contest": "بین الاقوامی",
+	"wlm-text-contact": "رابطہ",
+	"wlm-text-contest": "مقابلہ",
+	"wlm-text-donate": "عطیہ ݙیو",
+	"wlm-text-faq": "عمومی سوال",
+	"wlm-text-jury": "جیوری",
+	"wlm-text-monuments": "یادگاراں",
+	"wlm-text-news": "خبراں",
+	"wlm-text-participate": "حصہ گھنو!",
+	"wlm-text-prizes": "انعامات",
+	"wlm-text-rules": "قواعد",
+	"wlm-text-sponsors": "سرپرست",
+	"wlm-text-uploading": "اپ لوڈنگ"
+}
